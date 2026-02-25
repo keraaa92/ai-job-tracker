@@ -14,12 +14,12 @@ class SocialAuthController extends Controller
 {
     public function redirectToGoogle()
     {
-        return Socialite::driver('google')->stateless()->redirect();
+        return Socialite::driver('google')->stateless()->redirect(); //not an error
     }
 
     public function handleGoogleCallback()
     {
-        $googleUser = Socialite::driver('google')->stateless()->user();
+        $googleUser = Socialite::driver('google')->stateless()->user(); // not an error
 
         $user = User::where('email', $googleUser->email)->first();
 

@@ -60,4 +60,9 @@ public function role()
 {
     return $this->belongsTo(Role::class);
 }
+
+public function jobApplications(){
+    return $this->hasMany(JobApplication::class);
+}
+
 }
