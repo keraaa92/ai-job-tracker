@@ -40,7 +40,7 @@ class JobApplicationSeeder extends Seeder
                 'company_name' => 'Meta',
                 'job_title' => 'Full Stack Developer',
                 'job_description' => 'Build modern web applications with strong backend integration.',
-                'status' => 'pending',
+                'status' => 'offered',
                 'application_date' => now(),
                 'match_score' => 78.30,
             ],
